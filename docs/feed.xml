@@ -25,7 +25,45 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Sun, 13 Dec 2026 19:45:34 +0200</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:27:38 +0200</lastBuildDate>
+    <item>
+      <title>רבני המרפסת | יום הקדיש הכללי</title>
+      <description><![CDATA[<p>יום הקדיש הכללי<br>מעביר: רבני המרפסת<br>תאריך: ז׳ טבת תשפ״ז (17.12.2026)</p><p>#רבני_המרפסת</p>]]></description>
+      <content:encoded><![CDATA[<p>יום הקדיש הכללי<br>מעביר: רבני המרפסת<br>תאריך: ז׳ טבת תשפ״ז (17.12.2026)</p><p>#רבני_המרפסת</p>]]></content:encoded>
+      <itunes:summary>יום הקדיש הכללי
+מעביר: רבני המרפסת
+תאריך: ז׳ טבת תשפ״ז (17.12.2026)
+
+#רבני_המרפסת</itunes:summary>
+      <itunes:author>רבני המרפסת</itunes:author>
+      <itunes:keywords>רבני המרפסת</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/1yQg7u0z4DvA1T1IcEMGBqXSBUKKCybgI.mp3" length="62025177" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-536133fc-f7e4-482e-a3b1-6774d6a9df70</guid>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 +0200</pubDate>
+      <itunes:duration>7753</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:person role="host">רבני המרפסת</podcast:person>
+    </item>
+    <item>
+      <title>הרב חגי לונדין | פרשת ויגש</title>
+      <description><![CDATA[<p>פרשת ויגש<br>מעביר: הרב חגי לונדין<br>תאריך: ו׳ טבת תשפ״ז (16.12.2026)</p><p>#הרב_חגי_לונדין</p>]]></description>
+      <content:encoded><![CDATA[<p>פרשת ויגש<br>מעביר: הרב חגי לונדין<br>תאריך: ו׳ טבת תשפ״ז (16.12.2026)</p><p>#הרב_חגי_לונדין</p>]]></content:encoded>
+      <itunes:summary>פרשת ויגש
+מעביר: הרב חגי לונדין
+תאריך: ו׳ טבת תשפ״ז (16.12.2026)
+
+#הרב_חגי_לונדין</itunes:summary>
+      <itunes:author>הרב חגי לונדין</itunes:author>
+      <itunes:keywords>הרב חגי לונדין</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/1gRMmGNFN9WrH151UAG01pcv7rm3Q4aD7.mp3" length="27819189" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-2ad02188-d8ad-4bb7-a217-a4f92a405c44</guid>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 +0200</pubDate>
+      <itunes:duration>3477</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:person role="host">הרב חגי לונדין</podcast:person>
+    </item>
     <item>
       <title>הרב רועי אהרוני | ותצא דינה</title>
       <description><![CDATA[<p>ותצא דינה<br>מעביר: הרב רועי אהרוני<br>תאריך: י״ב כסלו תשפ״ז (22.11.2026)</p><p>#הרב_רועי_אהרוני</p>]]></description>
@@ -1014,7 +1052,7 @@
       <podcast:person role="host">הרב מרדכי מאיר</podcast:person>
     </item>
     <item>
-      <title>הרב חגי לונדין | צום ט' באב</title>
+      <title>הרב חגי לונדין | צום ט' באב · ט׳ אב תשפ״ו (חלק 2)</title>
       <description><![CDATA[<p>צום ט&#x27; באב<br>מעביר: הרב חגי לונדין<br>מועד: תשעה באב<br>תאריך: ט׳ אב תשפ״ו (23.07.2026)</p><p>#הרב_חגי_לונדין #תשעה_באב</p>]]></description>
       <content:encoded><![CDATA[<p>צום ט&#x27; באב<br>מעביר: הרב חגי לונדין<br>מועד: תשעה באב<br>תאריך: ט׳ אב תשפ״ו (23.07.2026)</p><p>#הרב_חגי_לונדין #תשעה_באב</p>]]></content:encoded>
       <itunes:summary>צום ט' באב
@@ -1034,20 +1072,21 @@
       <podcast:person role="host">הרב חגי לונדין</podcast:person>
     </item>
     <item>
-      <title>הרב חגי לונדין | התדמית בדורינו</title>
-      <description><![CDATA[<p>התדמית בדורינו<br>מעביר: הרב חגי לונדין<br>מסגרת: כולל ליל שישי<br>תאריך: כ״ד תמוז תשפ״ו (09.07.2026)</p><p>#הרב_חגי_לונדין #כולל_ליל_שישי</p>]]></description>
-      <content:encoded><![CDATA[<p>התדמית בדורינו<br>מעביר: הרב חגי לונדין<br>מסגרת: כולל ליל שישי<br>תאריך: כ״ד תמוז תשפ״ו (09.07.2026)</p><p>#הרב_חגי_לונדין #כולל_ליל_שישי</p>]]></content:encoded>
-      <itunes:summary>התדמית בדורינו
+      <title>הרב חגי לונדין | צום ט' באב · ט׳ אב תשפ״ו (חלק 1)</title>
+      <description><![CDATA[<p>צום ט&#x27; באב<br>מעביר: הרב חגי לונדין<br>מסגרת: כולל ליל שישי<br>מועד: תשעה באב<br>תאריך: ט׳ אב תשפ״ו (23.07.2026)</p><p>#הרב_חגי_לונדין #תשעה_באב #כולל_ליל_שישי</p>]]></description>
+      <content:encoded><![CDATA[<p>צום ט&#x27; באב<br>מעביר: הרב חגי לונדין<br>מסגרת: כולל ליל שישי<br>מועד: תשעה באב<br>תאריך: ט׳ אב תשפ״ו (23.07.2026)</p><p>#הרב_חגי_לונדין #תשעה_באב #כולל_ליל_שישי</p>]]></content:encoded>
+      <itunes:summary>צום ט' באב
 מעביר: הרב חגי לונדין
 מסגרת: כולל ליל שישי
-תאריך: כ״ד תמוז תשפ״ו (09.07.2026)
+מועד: תשעה באב
+תאריך: ט׳ אב תשפ״ו (23.07.2026)
 
-#הרב_חגי_לונדין #כולל_ליל_שישי</itunes:summary>
+#הרב_חגי_לונדין #תשעה_באב #כולל_ליל_שישי</itunes:summary>
       <itunes:author>הרב חגי לונדין</itunes:author>
-      <itunes:keywords>הרב חגי לונדין,כולל ליל שישי</itunes:keywords>
+      <itunes:keywords>הרב חגי לונדין,תשעה באב,כולל ליל שישי</itunes:keywords>
       <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/1WeqdFIglxHb5ej2nY4OtZjQm6Vbbimuw.mp3" length="35511959" type="audio/mpeg"/>
       <guid isPermaLink="false">mirpeset-rec-2b3732a1-0d97-4210-b28b-c21f32c6d571</guid>
-      <pubDate>Thu, 09 Jul 2026 20:00:00 +0300</pubDate>
+      <pubDate>Thu, 23 Jul 2026 20:00:00 +0300</pubDate>
       <itunes:duration>4438</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -1343,6 +1382,26 @@
       <podcast:person role="host">הרב ערן טמיר</podcast:person>
     </item>
     <item>
+      <title>הרב יוסי קבסה | כך היא גאולתן של ישראל א</title>
+      <description><![CDATA[<p>כך היא גאולתן של ישראל א<br>מעביר: הרב יוסי קבסה<br>סדרה: כך היא גאולתן של ישראל<br>תאריך: ט׳ אייר תשפ״ו (26.04.2026)</p><p>#הרב_יוסי_קבסה #כך_היא_גאולתן_של_ישראל</p>]]></description>
+      <content:encoded><![CDATA[<p>כך היא גאולתן של ישראל א<br>מעביר: הרב יוסי קבסה<br>סדרה: כך היא גאולתן של ישראל<br>תאריך: ט׳ אייר תשפ״ו (26.04.2026)</p><p>#הרב_יוסי_קבסה #כך_היא_גאולתן_של_ישראל</p>]]></content:encoded>
+      <itunes:summary>כך היא גאולתן של ישראל א
+מעביר: הרב יוסי קבסה
+סדרה: כך היא גאולתן של ישראל
+תאריך: ט׳ אייר תשפ״ו (26.04.2026)
+
+#הרב_יוסי_קבסה #כך_היא_גאולתן_של_ישראל</itunes:summary>
+      <itunes:author>הרב יוסי קבסה</itunes:author>
+      <itunes:keywords>הרב יוסי קבסה,כך היא גאולתן של ישראל</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/1wqfn9Am0oPhtrif9CPh7Mbw4cb32IlBz.mp3" length="20510986" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-e683f985-7dc6-4050-a130-3ad62b39992e</guid>
+      <pubDate>Sun, 26 Apr 2026 20:00:00 +0300</pubDate>
+      <itunes:duration>2563</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:person role="host">הרב יוסי קבסה</podcast:person>
+    </item>
+    <item>
       <title>הרב יוסי קבסה | כך היא גאולתן של ישראל 2</title>
       <description><![CDATA[<p>כך היא גאולתן של ישראל 2<br>מעביר: הרב יוסי קבסה<br>סדרה: כך היא גאולתן של ישראל<br>תאריך: ט׳ אייר תשפ״ו (26.04.2026)</p><p>#הרב_יוסי_קבסה #כך_היא_גאולתן_של_ישראל</p>]]></description>
       <content:encoded><![CDATA[<p>כך היא גאולתן של ישראל 2<br>מעביר: הרב יוסי קבסה<br>סדרה: כך היא גאולתן של ישראל<br>תאריך: ט׳ אייר תשפ״ו (26.04.2026)</p><p>#הרב_יוסי_קבסה #כך_היא_גאולתן_של_ישראל</p>]]></content:encoded>
@@ -1384,24 +1443,25 @@
       <podcast:person role="host">הרב אלי פיינסילבר</podcast:person>
     </item>
     <item>
-      <title>הרב יוסי קבסה | כך היא גאולתן של ישראל א</title>
-      <description><![CDATA[<p>כך היא גאולתן של ישראל א<br>מעביר: הרב יוסי קבסה<br>סדרה: כך היא גאולתן של ישראל<br>תאריך: ב׳ אייר תשפ״ו (19.04.2026)</p><p>#הרב_יוסי_קבסה #כך_היא_גאולתן_של_ישראל</p>]]></description>
-      <content:encoded><![CDATA[<p>כך היא גאולתן של ישראל א<br>מעביר: הרב יוסי קבסה<br>סדרה: כך היא גאולתן של ישראל<br>תאריך: ב׳ אייר תשפ״ו (19.04.2026)</p><p>#הרב_יוסי_קבסה #כך_היא_גאולתן_של_ישראל</p>]]></content:encoded>
-      <itunes:summary>כך היא גאולתן של ישראל א
-מעביר: הרב יוסי קבסה
-סדרה: כך היא גאולתן של ישראל
-תאריך: ב׳ אייר תשפ״ו (19.04.2026)
+      <title>הרב יוני מילוא | תזריע מצורע · כ״ט ניסן תשפ״ו (חלק 2)</title>
+      <description><![CDATA[<p>תזריע מצורע<br>מעביר: הרב יוני מילוא<br>מסגרת: כולל ליל שישי<br>תאריך: כ״ט ניסן תשפ״ו (16.04.2026)<br>מקום: המרפסת</p><p>#הרב_יוני_מילוא #כולל_ליל_שישי</p>]]></description>
+      <content:encoded><![CDATA[<p>תזריע מצורע<br>מעביר: הרב יוני מילוא<br>מסגרת: כולל ליל שישי<br>תאריך: כ״ט ניסן תשפ״ו (16.04.2026)<br>מקום: המרפסת</p><p>#הרב_יוני_מילוא #כולל_ליל_שישי</p>]]></content:encoded>
+      <itunes:summary>תזריע מצורע
+מעביר: הרב יוני מילוא
+מסגרת: כולל ליל שישי
+תאריך: כ״ט ניסן תשפ״ו (16.04.2026)
+מקום: המרפסת
 
-#הרב_יוסי_קבסה #כך_היא_גאולתן_של_ישראל</itunes:summary>
-      <itunes:author>הרב יוסי קבסה</itunes:author>
-      <itunes:keywords>הרב יוסי קבסה,כך היא גאולתן של ישראל</itunes:keywords>
-      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/1wqfn9Am0oPhtrif9CPh7Mbw4cb32IlBz.mp3" length="20510986" type="audio/mpeg"/>
-      <guid isPermaLink="false">mirpeset-rec-e683f985-7dc6-4050-a130-3ad62b39992e</guid>
-      <pubDate>Sun, 19 Apr 2026 20:00:00 +0300</pubDate>
-      <itunes:duration>2563</itunes:duration>
+#הרב_יוני_מילוא #כולל_ליל_שישי</itunes:summary>
+      <itunes:author>הרב יוני מילוא</itunes:author>
+      <itunes:keywords>הרב יוני מילוא,כולל ליל שישי</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/1xapj8szNF0jm50Z1ssQua8OQs3K3gxm_.mp3" length="29972744" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-f865383e-7154-422e-8103-dcbb5a240461</guid>
+      <pubDate>Thu, 16 Apr 2026 20:00:00 +0300</pubDate>
+      <itunes:duration>3746</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
-      <podcast:person role="host">הרב יוסי קבסה</podcast:person>
+      <podcast:person role="host">הרב יוני מילוא</podcast:person>
     </item>
     <item>
       <title>הרב חגי לונדין | כך היא גאולתן של ישראל א</title>
@@ -1425,7 +1485,7 @@
       <podcast:person role="host">הרב חגי לונדין</podcast:person>
     </item>
     <item>
-      <title>הרב יוני מילוא | תזריע מצורע</title>
+      <title>הרב יוני מילוא | תזריע מצורע · כ״ט ניסן תשפ״ו (חלק 1)</title>
       <description><![CDATA[<p>תזריע מצורע<br>מעביר: הרב יוני מילוא<br>מסגרת: כולל ליל שישי<br>תאריך: כ״ט ניסן תשפ״ו (16.04.2026)<br>מקום: המרפסת</p><p>#הרב_יוני_מילוא #כולל_ליל_שישי</p>]]></description>
       <content:encoded><![CDATA[<p>תזריע מצורע<br>מעביר: הרב יוני מילוא<br>מסגרת: כולל ליל שישי<br>תאריך: כ״ט ניסן תשפ״ו (16.04.2026)<br>מקום: המרפסת</p><p>#הרב_יוני_מילוא #כולל_ליל_שישי</p>]]></content:encoded>
       <itunes:summary>תזריע מצורע
@@ -1444,6 +1504,48 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <podcast:person role="host">הרב יוני מילוא</podcast:person>
+    </item>
+    <item>
+      <title>הרב אברהם בלס | חגי ניסן אייר – חג הלאומיות והחירות · כ״ה ניסן תשפ״ו (חלק 2)</title>
+      <description><![CDATA[<p>חגי ניסן אייר – חג הלאומיות והחירות<br>מעביר: הרב אברהם בלס<br>סדרה: חגי ניסן אייר<br>מועד: פסח<br>תאריך: כ״ה ניסן תשפ״ו (12.04.2026)</p><p>#הרב_אברהם_בלס #פסח #חגי_ניסן_אייר</p>]]></description>
+      <content:encoded><![CDATA[<p>חגי ניסן אייר – חג הלאומיות והחירות<br>מעביר: הרב אברהם בלס<br>סדרה: חגי ניסן אייר<br>מועד: פסח<br>תאריך: כ״ה ניסן תשפ״ו (12.04.2026)</p><p>#הרב_אברהם_בלס #פסח #חגי_ניסן_אייר</p>]]></content:encoded>
+      <itunes:summary>חגי ניסן אייר – חג הלאומיות והחירות
+מעביר: הרב אברהם בלס
+סדרה: חגי ניסן אייר
+מועד: פסח
+תאריך: כ״ה ניסן תשפ״ו (12.04.2026)
+
+#הרב_אברהם_בלס #פסח #חגי_ניסן_אייר</itunes:summary>
+      <itunes:author>הרב אברהם בלס</itunes:author>
+      <itunes:keywords>הרב אברהם בלס,פסח,חגי ניסן אייר</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/1X1oQNdG_jMLkK_vpl3JdN1kLyqbbjDSf.mp3" length="31717946" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-ece525dd-9c5d-4683-aee6-ea087d975904</guid>
+      <pubDate>Sun, 12 Apr 2026 20:00:00 +0300</pubDate>
+      <itunes:duration>3964</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:person role="host">הרב אברהם בלס</podcast:person>
+    </item>
+    <item>
+      <title>הרב אברהם בלס | חגי ניסן אייר – חג הלאומיות והחירות · כ״ה ניסן תשפ״ו (חלק 1)</title>
+      <description><![CDATA[<p>חגי ניסן אייר – חג הלאומיות והחירות<br>מעביר: הרב אברהם בלס<br>סדרה: חגי ניסן אייר<br>מועד: פסח<br>תאריך: כ״ה ניסן תשפ״ו (12.04.2026)</p><p>#הרב_אברהם_בלס #פסח #חגי_ניסן_אייר</p>]]></description>
+      <content:encoded><![CDATA[<p>חגי ניסן אייר – חג הלאומיות והחירות<br>מעביר: הרב אברהם בלס<br>סדרה: חגי ניסן אייר<br>מועד: פסח<br>תאריך: כ״ה ניסן תשפ״ו (12.04.2026)</p><p>#הרב_אברהם_בלס #פסח #חגי_ניסן_אייר</p>]]></content:encoded>
+      <itunes:summary>חגי ניסן אייר – חג הלאומיות והחירות
+מעביר: הרב אברהם בלס
+סדרה: חגי ניסן אייר
+מועד: פסח
+תאריך: כ״ה ניסן תשפ״ו (12.04.2026)
+
+#הרב_אברהם_בלס #פסח #חגי_ניסן_אייר</itunes:summary>
+      <itunes:author>הרב אברהם בלס</itunes:author>
+      <itunes:keywords>הרב אברהם בלס,פסח,חגי ניסן אייר</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/1X1oQNdG_jMLkK_vpl3JdN1kLyqbbjDSf.mp3" length="31717946" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-c753b694-a0a8-449d-bcde-edcba8f5278a</guid>
+      <pubDate>Sun, 12 Apr 2026 20:00:00 +0300</pubDate>
+      <itunes:duration>3964</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:person role="host">הרב אברהם בלס</podcast:person>
     </item>
     <item>
       <title>הרב אברהם בלס | חגי ניסן אייר – חג הגאולה עפ הירושלמי</title>
@@ -1507,48 +1609,6 @@
       <podcast:person role="host">הרב שי סבג</podcast:person>
     </item>
     <item>
-      <title>הרב אברהם בלס | חגי ניסן אייר – חג הלאומיות והחירות · י״א ניסן תשפ״ו (חלק 2)</title>
-      <description><![CDATA[<p>חגי ניסן אייר – חג הלאומיות והחירות<br>מעביר: הרב אברהם בלס<br>סדרה: חגי ניסן אייר<br>מועד: פסח<br>תאריך: י״א ניסן תשפ״ו (29.03.2026)</p><p>#הרב_אברהם_בלס #פסח #חגי_ניסן_אייר</p>]]></description>
-      <content:encoded><![CDATA[<p>חגי ניסן אייר – חג הלאומיות והחירות<br>מעביר: הרב אברהם בלס<br>סדרה: חגי ניסן אייר<br>מועד: פסח<br>תאריך: י״א ניסן תשפ״ו (29.03.2026)</p><p>#הרב_אברהם_בלס #פסח #חגי_ניסן_אייר</p>]]></content:encoded>
-      <itunes:summary>חגי ניסן אייר – חג הלאומיות והחירות
-מעביר: הרב אברהם בלס
-סדרה: חגי ניסן אייר
-מועד: פסח
-תאריך: י״א ניסן תשפ״ו (29.03.2026)
-
-#הרב_אברהם_בלס #פסח #חגי_ניסן_אייר</itunes:summary>
-      <itunes:author>הרב אברהם בלס</itunes:author>
-      <itunes:keywords>הרב אברהם בלס,פסח,חגי ניסן אייר</itunes:keywords>
-      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/1X1oQNdG_jMLkK_vpl3JdN1kLyqbbjDSf.mp3" length="31717946" type="audio/mpeg"/>
-      <guid isPermaLink="false">mirpeset-rec-ece525dd-9c5d-4683-aee6-ea087d975904</guid>
-      <pubDate>Sun, 29 Mar 2026 20:00:00 +0300</pubDate>
-      <itunes:duration>3964</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-      <podcast:person role="host">הרב אברהם בלס</podcast:person>
-    </item>
-    <item>
-      <title>הרב אברהם בלס | חגי ניסן אייר – חג הלאומיות והחירות · י״א ניסן תשפ״ו (חלק 1)</title>
-      <description><![CDATA[<p>חגי ניסן אייר – חג הלאומיות והחירות<br>מעביר: הרב אברהם בלס<br>סדרה: חגי ניסן אייר<br>מועד: פסח<br>תאריך: י״א ניסן תשפ״ו (29.03.2026)</p><p>#הרב_אברהם_בלס #פסח #חגי_ניסן_אייר</p>]]></description>
-      <content:encoded><![CDATA[<p>חגי ניסן אייר – חג הלאומיות והחירות<br>מעביר: הרב אברהם בלס<br>סדרה: חגי ניסן אייר<br>מועד: פסח<br>תאריך: י״א ניסן תשפ״ו (29.03.2026)</p><p>#הרב_אברהם_בלס #פסח #חגי_ניסן_אייר</p>]]></content:encoded>
-      <itunes:summary>חגי ניסן אייר – חג הלאומיות והחירות
-מעביר: הרב אברהם בלס
-סדרה: חגי ניסן אייר
-מועד: פסח
-תאריך: י״א ניסן תשפ״ו (29.03.2026)
-
-#הרב_אברהם_בלס #פסח #חגי_ניסן_אייר</itunes:summary>
-      <itunes:author>הרב אברהם בלס</itunes:author>
-      <itunes:keywords>הרב אברהם בלס,פסח,חגי ניסן אייר</itunes:keywords>
-      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/1X1oQNdG_jMLkK_vpl3JdN1kLyqbbjDSf.mp3" length="31717946" type="audio/mpeg"/>
-      <guid isPermaLink="false">mirpeset-rec-c753b694-a0a8-449d-bcde-edcba8f5278a</guid>
-      <pubDate>Sun, 29 Mar 2026 20:00:00 +0300</pubDate>
-      <itunes:duration>3964</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-      <podcast:person role="host">הרב אברהם בלס</podcast:person>
-    </item>
-    <item>
       <title>הרב לביא אנגלמן | ליל הסדר התרחשות חיה</title>
       <description><![CDATA[<p>ליל הסדר התרחשות חיה<br>מעביר: הרב לביא אנגלמן<br>מועד: פסח<br>תאריך: ט׳ ניסן תשפ״ו (27.03.2026)<br>מקום: המרפסת</p><p>#הרב_לביא_אנגלמן #פסח</p>]]></description>
       <content:encoded><![CDATA[<p>ליל הסדר התרחשות חיה<br>מעביר: הרב לביא אנגלמן<br>מועד: פסח<br>תאריך: ט׳ ניסן תשפ״ו (27.03.2026)<br>מקום: המרפסת</p><p>#הרב_לביא_אנגלמן #פסח</p>]]></content:encoded>
@@ -1589,26 +1649,6 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <podcast:person role="host">הרב אהוד אחיטוב</podcast:person>
-    </item>
-    <item>
-      <title>הרב יוני מילוא | איך בונים בית מחדש. יוני מלוא. ויקהל פקודי</title>
-      <description><![CDATA[<p>איך בונים בית מחדש. יוני מלוא. ויקהל פקודי<br>מעביר: הרב יוני מילוא<br>מסגרת: כולל ליל שישי<br>תאריך: כ״ג אדר תשפ״ו (12.03.2026)</p><p>#הרב_יוני_מילוא #כולל_ליל_שישי</p>]]></description>
-      <content:encoded><![CDATA[<p>איך בונים בית מחדש. יוני מלוא. ויקהל פקודי<br>מעביר: הרב יוני מילוא<br>מסגרת: כולל ליל שישי<br>תאריך: כ״ג אדר תשפ״ו (12.03.2026)</p><p>#הרב_יוני_מילוא #כולל_ליל_שישי</p>]]></content:encoded>
-      <itunes:summary>איך בונים בית מחדש. יוני מלוא. ויקהל פקודי
-מעביר: הרב יוני מילוא
-מסגרת: כולל ליל שישי
-תאריך: כ״ג אדר תשפ״ו (12.03.2026)
-
-#הרב_יוני_מילוא #כולל_ליל_שישי</itunes:summary>
-      <itunes:author>הרב יוני מילוא</itunes:author>
-      <itunes:keywords>הרב יוני מילוא,כולל ליל שישי</itunes:keywords>
-      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/1xapj8szNF0jm50Z1ssQua8OQs3K3gxm_.mp3" length="29972744" type="audio/mpeg"/>
-      <guid isPermaLink="false">mirpeset-rec-f865383e-7154-422e-8103-dcbb5a240461</guid>
-      <pubDate>Thu, 12 Mar 2026 20:00:00 +0200</pubDate>
-      <itunes:duration>3746</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-      <podcast:person role="host">הרב יוני מילוא</podcast:person>
     </item>
     <item>
       <title>הרב אהוד אחיטוב | חוקת הפסח</title>
@@ -1863,6 +1903,28 @@
       <podcast:person role="host">הרב אלי פיינסילבר</podcast:person>
     </item>
     <item>
+      <title>הרב מרדכי מאיר | הקלטת עבודת התפילה – הערות על טעמי המצוות כתב סופר, מפגש 2</title>
+      <description><![CDATA[<p>הקלטת עבודת התפילה – הערות על טעמי המצוות כתב סופר, מפגש 2<br>מעביר: הרב מרדכי מאיר<br>סדרה: הקלטת עבודת התפילה · מפגש 2<br>מסגרת: כולל ליל שישי<br>תאריך: י״ח שבט תשפ״ו (05.02.2026)<br>מקום: המרפסת</p><p>#הרב_מרדכי_מאיר #הקלטת_עבודת_התפילה #כולל_ליל_שישי</p>]]></description>
+      <content:encoded><![CDATA[<p>הקלטת עבודת התפילה – הערות על טעמי המצוות כתב סופר, מפגש 2<br>מעביר: הרב מרדכי מאיר<br>סדרה: הקלטת עבודת התפילה · מפגש 2<br>מסגרת: כולל ליל שישי<br>תאריך: י״ח שבט תשפ״ו (05.02.2026)<br>מקום: המרפסת</p><p>#הרב_מרדכי_מאיר #הקלטת_עבודת_התפילה #כולל_ליל_שישי</p>]]></content:encoded>
+      <itunes:summary>הקלטת עבודת התפילה – הערות על טעמי המצוות כתב סופר, מפגש 2
+מעביר: הרב מרדכי מאיר
+סדרה: הקלטת עבודת התפילה · מפגש 2
+מסגרת: כולל ליל שישי
+תאריך: י״ח שבט תשפ״ו (05.02.2026)
+מקום: המרפסת
+
+#הרב_מרדכי_מאיר #הקלטת_עבודת_התפילה #כולל_ליל_שישי</itunes:summary>
+      <itunes:author>הרב מרדכי מאיר</itunes:author>
+      <itunes:keywords>הרב מרדכי מאיר,הקלטת עבודת התפילה,כולל ליל שישי</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/1zjo6w5LVVCi_uIyAnMBv1cOHfi2b95QK.mp3" length="23795084" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-d0be5f66-b26e-47f2-913b-58a6404ed08e</guid>
+      <pubDate>Thu, 05 Feb 2026 20:00:00 +0200</pubDate>
+      <itunes:duration>2974</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:person role="host">הרב מרדכי מאיר</podcast:person>
+    </item>
+    <item>
       <title>הרב מרדכי מאיר | הערות על טעמי המצוות כתב סופר</title>
       <description><![CDATA[<p>הערות על טעמי המצוות כתב סופר<br>מעביר: הרב מרדכי מאיר<br>מסגרת: כולל ליל שישי<br>תאריך: י״ח שבט תשפ״ו (05.02.2026)<br>מקום: המרפסת</p><p>#הרב_מרדכי_מאיר #כולל_ליל_שישי</p>]]></description>
       <content:encoded><![CDATA[<p>הערות על טעמי המצוות כתב סופר<br>מעביר: הרב מרדכי מאיר<br>מסגרת: כולל ליל שישי<br>תאריך: י״ח שבט תשפ״ו (05.02.2026)<br>מקום: המרפסת</p><p>#הרב_מרדכי_מאיר #כולל_ליל_שישי</p>]]></content:encoded>
@@ -1879,6 +1941,28 @@
       <guid isPermaLink="false">mirpeset-rec-baed7ae3-c38b-453c-976e-37a08d60dd2a</guid>
       <pubDate>Thu, 05 Feb 2026 20:00:00 +0200</pubDate>
       <itunes:duration>2496</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:person role="host">הרב מרדכי מאיר</podcast:person>
+    </item>
+    <item>
+      <title>הרב מרדכי מאיר | הקלטת עבודת התפילה – הערות על טעמי המצוות כתב סופר, מפגש 3</title>
+      <description><![CDATA[<p>הקלטת עבודת התפילה – הערות על טעמי המצוות כתב סופר, מפגש 3<br>מעביר: הרב מרדכי מאיר<br>סדרה: הקלטת עבודת התפילה · מפגש 3<br>מסגרת: כולל ליל שישי<br>תאריך: י״ח שבט תשפ״ו (05.02.2026)<br>מקום: המרפסת</p><p>#הרב_מרדכי_מאיר #הקלטת_עבודת_התפילה #כולל_ליל_שישי</p>]]></description>
+      <content:encoded><![CDATA[<p>הקלטת עבודת התפילה – הערות על טעמי המצוות כתב סופר, מפגש 3<br>מעביר: הרב מרדכי מאיר<br>סדרה: הקלטת עבודת התפילה · מפגש 3<br>מסגרת: כולל ליל שישי<br>תאריך: י״ח שבט תשפ״ו (05.02.2026)<br>מקום: המרפסת</p><p>#הרב_מרדכי_מאיר #הקלטת_עבודת_התפילה #כולל_ליל_שישי</p>]]></content:encoded>
+      <itunes:summary>הקלטת עבודת התפילה – הערות על טעמי המצוות כתב סופר, מפגש 3
+מעביר: הרב מרדכי מאיר
+סדרה: הקלטת עבודת התפילה · מפגש 3
+מסגרת: כולל ליל שישי
+תאריך: י״ח שבט תשפ״ו (05.02.2026)
+מקום: המרפסת
+
+#הרב_מרדכי_מאיר #הקלטת_עבודת_התפילה #כולל_ליל_שישי</itunes:summary>
+      <itunes:author>הרב מרדכי מאיר</itunes:author>
+      <itunes:keywords>הרב מרדכי מאיר,הקלטת עבודת התפילה,כולל ליל שישי</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/16OJ-Qm3nufv-z774GYHa55buIIG23Y-5.mp3" length="19862092" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-b27ca83b-990e-4422-b632-9f8216d482a5</guid>
+      <pubDate>Thu, 05 Feb 2026 20:00:00 +0200</pubDate>
+      <itunes:duration>2482</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <podcast:person role="host">הרב מרדכי מאיר</podcast:person>
@@ -1984,26 +2068,6 @@
       <podcast:person role="host">הרב יוסי קבסה</podcast:person>
     </item>
     <item>
-      <title>הרב מרדכי מאיר | עבודת התפילה, מפגש שלישי</title>
-      <description><![CDATA[<p>עבודת התפילה, מפגש שלישי<br>מעביר: הרב מרדכי מאיר<br>סדרה: עבודת התפילה · מפגש 3<br>תאריך: כ״ט טבת תשפ״ו (18.01.2026)</p><p>#הרב_מרדכי_מאיר #עבודת_התפילה</p>]]></description>
-      <content:encoded><![CDATA[<p>עבודת התפילה, מפגש שלישי<br>מעביר: הרב מרדכי מאיר<br>סדרה: עבודת התפילה · מפגש 3<br>תאריך: כ״ט טבת תשפ״ו (18.01.2026)</p><p>#הרב_מרדכי_מאיר #עבודת_התפילה</p>]]></content:encoded>
-      <itunes:summary>עבודת התפילה, מפגש שלישי
-מעביר: הרב מרדכי מאיר
-סדרה: עבודת התפילה · מפגש 3
-תאריך: כ״ט טבת תשפ״ו (18.01.2026)
-
-#הרב_מרדכי_מאיר #עבודת_התפילה</itunes:summary>
-      <itunes:author>הרב מרדכי מאיר</itunes:author>
-      <itunes:keywords>הרב מרדכי מאיר,עבודת התפילה</itunes:keywords>
-      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/16OJ-Qm3nufv-z774GYHa55buIIG23Y-5.mp3" length="19862092" type="audio/mpeg"/>
-      <guid isPermaLink="false">mirpeset-rec-b27ca83b-990e-4422-b632-9f8216d482a5</guid>
-      <pubDate>Sun, 18 Jan 2026 20:00:00 +0200</pubDate>
-      <itunes:duration>2482</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-      <podcast:person role="host">הרב מרדכי מאיר</podcast:person>
-    </item>
-    <item>
       <title>הרב יוני מילוא | וארא</title>
       <description><![CDATA[<p>וארא<br>מעביר: הרב יוני מילוא<br>מסגרת: כולל ליל שישי<br>תאריך: כ״ו טבת תשפ״ו (15.01.2026)<br>מקום: המרפסת</p><p>#הרב_יוני_מילוא #כולל_ליל_שישי</p>]]></description>
       <content:encoded><![CDATA[<p>וארא<br>מעביר: הרב יוני מילוא<br>מסגרת: כולל ליל שישי<br>תאריך: כ״ו טבת תשפ״ו (15.01.2026)<br>מקום: המרפסת</p><p>#הרב_יוני_מילוא #כולל_ליל_שישי</p>]]></content:encoded>
@@ -2025,26 +2089,6 @@
       <podcast:person role="host">הרב יוני מילוא</podcast:person>
     </item>
     <item>
-      <title>הרב מרדכי מאיר | עבודת התפילה, מפגש שני</title>
-      <description><![CDATA[<p>עבודת התפילה, מפגש שני<br>מעביר: הרב מרדכי מאיר<br>סדרה: עבודת התפילה · מפגש 2<br>תאריך: כ״ב טבת תשפ״ו (11.01.2026)</p><p>#הרב_מרדכי_מאיר #עבודת_התפילה</p>]]></description>
-      <content:encoded><![CDATA[<p>עבודת התפילה, מפגש שני<br>מעביר: הרב מרדכי מאיר<br>סדרה: עבודת התפילה · מפגש 2<br>תאריך: כ״ב טבת תשפ״ו (11.01.2026)</p><p>#הרב_מרדכי_מאיר #עבודת_התפילה</p>]]></content:encoded>
-      <itunes:summary>עבודת התפילה, מפגש שני
-מעביר: הרב מרדכי מאיר
-סדרה: עבודת התפילה · מפגש 2
-תאריך: כ״ב טבת תשפ״ו (11.01.2026)
-
-#הרב_מרדכי_מאיר #עבודת_התפילה</itunes:summary>
-      <itunes:author>הרב מרדכי מאיר</itunes:author>
-      <itunes:keywords>הרב מרדכי מאיר,עבודת התפילה</itunes:keywords>
-      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/1zjo6w5LVVCi_uIyAnMBv1cOHfi2b95QK.mp3" length="23795084" type="audio/mpeg"/>
-      <guid isPermaLink="false">mirpeset-rec-d0be5f66-b26e-47f2-913b-58a6404ed08e</guid>
-      <pubDate>Sun, 11 Jan 2026 20:00:00 +0200</pubDate>
-      <itunes:duration>2974</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-      <podcast:person role="host">הרב מרדכי מאיר</podcast:person>
-    </item>
-    <item>
       <title>הרב יואב אוריאל | ואלה שמות</title>
       <description><![CDATA[<p>ואלה שמות<br>מעביר: הרב יואב אוריאל<br>מסגרת: כולל ליל שישי<br>תאריך: י״ט טבת תשפ״ו (08.01.2026)</p><p>#הרב_יואב_אוריאל #כולל_ליל_שישי</p>]]></description>
       <content:encoded><![CDATA[<p>ואלה שמות<br>מעביר: הרב יואב אוריאל<br>מסגרת: כולל ליל שישי<br>תאריך: י״ט טבת תשפ״ו (08.01.2026)</p><p>#הרב_יואב_אוריאל #כולל_ליל_שישי</p>]]></content:encoded>
@@ -2060,6 +2104,27 @@
       <guid isPermaLink="false">mirpeset-rec-39df7e00-6608-46e0-839a-2e1bec88e91a</guid>
       <pubDate>Thu, 08 Jan 2026 20:00:00 +0200</pubDate>
       <itunes:duration>3475</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:person role="host">הרב יואב אוריאל</podcast:person>
+    </item>
+    <item>
+      <title>הרב יואב אוריאל | הכנה לחנוכה</title>
+      <description><![CDATA[<p>הכנה לחנוכה<br>מעביר: הרב יואב אוריאל<br>מסגרת: כולל ליל שישי<br>מועד: חנוכה<br>תאריך: י״ט טבת תשפ״ו (08.01.2026)</p><p>#הרב_יואב_אוריאל #חנוכה #כולל_ליל_שישי</p>]]></description>
+      <content:encoded><![CDATA[<p>הכנה לחנוכה<br>מעביר: הרב יואב אוריאל<br>מסגרת: כולל ליל שישי<br>מועד: חנוכה<br>תאריך: י״ט טבת תשפ״ו (08.01.2026)</p><p>#הרב_יואב_אוריאל #חנוכה #כולל_ליל_שישי</p>]]></content:encoded>
+      <itunes:summary>הכנה לחנוכה
+מעביר: הרב יואב אוריאל
+מסגרת: כולל ליל שישי
+מועד: חנוכה
+תאריך: י״ט טבת תשפ״ו (08.01.2026)
+
+#הרב_יואב_אוריאל #חנוכה #כולל_ליל_שישי</itunes:summary>
+      <itunes:author>הרב יואב אוריאל</itunes:author>
+      <itunes:keywords>הרב יואב אוריאל,חנוכה,כולל ליל שישי</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2025/1DHm1SjRFUQJaFlbB6clWSsBc3ir5poQd.mp3" length="24553244" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-080df18b-6125-432c-9ce6-504049c0bf91</guid>
+      <pubDate>Thu, 08 Jan 2026 20:00:00 +0200</pubDate>
+      <itunes:duration>3069</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <podcast:person role="host">הרב יואב אוריאל</podcast:person>
@@ -2103,6 +2168,26 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <podcast:person role="host">הרב צחי משען</podcast:person>
+    </item>
+    <item>
+      <title>הרב ערן דאום | למה הנס שמונה ימים</title>
+      <description><![CDATA[<p>למה הנס שמונה ימים<br>מעביר: הרב ערן דאום<br>מועד: עשרה בטבת<br>תאריך: ט׳ טבת תשפ״ו (29.12.2025)</p><p>#הרב_ערן_דאום #עשרה_בטבת</p>]]></description>
+      <content:encoded><![CDATA[<p>למה הנס שמונה ימים<br>מעביר: הרב ערן דאום<br>מועד: עשרה בטבת<br>תאריך: ט׳ טבת תשפ״ו (29.12.2025)</p><p>#הרב_ערן_דאום #עשרה_בטבת</p>]]></content:encoded>
+      <itunes:summary>למה הנס שמונה ימים
+מעביר: הרב ערן דאום
+מועד: עשרה בטבת
+תאריך: ט׳ טבת תשפ״ו (29.12.2025)
+
+#הרב_ערן_דאום #עשרה_בטבת</itunes:summary>
+      <itunes:author>הרב ערן דאום</itunes:author>
+      <itunes:keywords>הרב ערן דאום,עשרה בטבת</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2025/1FI778RNXFx3mOuUU4S6M-uzXlRSRPS6i.mp3" length="21622707" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-a72a0f10-45f5-44d3-83cb-0be9e2913d3f</guid>
+      <pubDate>Mon, 29 Dec 2025 20:00:00 +0200</pubDate>
+      <itunes:duration>2702</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:person role="host">הרב ערן דאום</podcast:person>
     </item>
     <item>
       <title>ד"ר חגי בן ארצי | עשרה בטבת</title>
@@ -2168,27 +2253,6 @@
       <podcast:person role="host">הרב יוני מילוא</podcast:person>
     </item>
     <item>
-      <title>הרב ערן דאום | פרשת שבוע</title>
-      <description><![CDATA[<p>פרשת שבוע<br>מעביר: הרב ערן דאום<br>מסגרת: כולל ליל שישי<br>תאריך: כ״ח כסלו תשפ״ו (18.12.2025)<br>מקום: המרפסת</p><p>#הרב_ערן_דאום #כולל_ליל_שישי</p>]]></description>
-      <content:encoded><![CDATA[<p>פרשת שבוע<br>מעביר: הרב ערן דאום<br>מסגרת: כולל ליל שישי<br>תאריך: כ״ח כסלו תשפ״ו (18.12.2025)<br>מקום: המרפסת</p><p>#הרב_ערן_דאום #כולל_ליל_שישי</p>]]></content:encoded>
-      <itunes:summary>פרשת שבוע
-מעביר: הרב ערן דאום
-מסגרת: כולל ליל שישי
-תאריך: כ״ח כסלו תשפ״ו (18.12.2025)
-מקום: המרפסת
-
-#הרב_ערן_דאום #כולל_ליל_שישי</itunes:summary>
-      <itunes:author>הרב ערן דאום</itunes:author>
-      <itunes:keywords>הרב ערן דאום,כולל ליל שישי</itunes:keywords>
-      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2025/1FI778RNXFx3mOuUU4S6M-uzXlRSRPS6i.mp3" length="21622707" type="audio/mpeg"/>
-      <guid isPermaLink="false">mirpeset-rec-a72a0f10-45f5-44d3-83cb-0be9e2913d3f</guid>
-      <pubDate>Thu, 18 Dec 2025 20:00:00 +0200</pubDate>
-      <itunes:duration>2702</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-      <podcast:person role="host">הרב ערן דאום</podcast:person>
-    </item>
-    <item>
       <title>הרב ניסים דעי | נס חנוכה</title>
       <description><![CDATA[<p>נס חנוכה<br>מעביר: הרב ניסים דעי<br>מועד: חנוכה<br>תאריך: כ״ח כסלו תשפ״ו (18.12.2025)<br>מקום: המרפסת</p><p>#הרב_ניסים_דעי #חנוכה</p>]]></description>
       <content:encoded><![CDATA[<p>נס חנוכה<br>מעביר: הרב ניסים דעי<br>מועד: חנוכה<br>תאריך: כ״ח כסלו תשפ״ו (18.12.2025)<br>מקום: המרפסת</p><p>#הרב_ניסים_דעי #חנוכה</p>]]></content:encoded>
@@ -2228,26 +2292,6 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <podcast:person role="host">הרב ברוך רוזנבלום</podcast:person>
-    </item>
-    <item>
-      <title>הרב יואב אוריאל | נס חנוכה בתנך</title>
-      <description><![CDATA[<p>נס חנוכה בתנך<br>מעביר: הרב יואב אוריאל<br>מועד: חנוכה<br>תאריך: כ״ד כסלו תשפ״ו (14.12.2025)</p><p>#הרב_יואב_אוריאל #חנוכה</p>]]></description>
-      <content:encoded><![CDATA[<p>נס חנוכה בתנך<br>מעביר: הרב יואב אוריאל<br>מועד: חנוכה<br>תאריך: כ״ד כסלו תשפ״ו (14.12.2025)</p><p>#הרב_יואב_אוריאל #חנוכה</p>]]></content:encoded>
-      <itunes:summary>נס חנוכה בתנך
-מעביר: הרב יואב אוריאל
-מועד: חנוכה
-תאריך: כ״ד כסלו תשפ״ו (14.12.2025)
-
-#הרב_יואב_אוריאל #חנוכה</itunes:summary>
-      <itunes:author>הרב יואב אוריאל</itunes:author>
-      <itunes:keywords>הרב יואב אוריאל,חנוכה</itunes:keywords>
-      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2025/1DHm1SjRFUQJaFlbB6clWSsBc3ir5poQd.mp3" length="24553244" type="audio/mpeg"/>
-      <guid isPermaLink="false">mirpeset-rec-080df18b-6125-432c-9ce6-504049c0bf91</guid>
-      <pubDate>Sun, 14 Dec 2025 20:00:00 +0200</pubDate>
-      <itunes:duration>3069</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-      <podcast:person role="host">הרב יואב אוריאל</podcast:person>
     </item>
     <item>
       <title>הרב אהוד אחיטוב | מעמד הסעודות בחנוכה</title>
@@ -2313,7 +2357,27 @@
       <podcast:person role="host">הרב אהרן כהן</podcast:person>
     </item>
     <item>
-      <title>הרב יחיאל יעיש | חובת האדם בעולמו, מפגש שלישי</title>
+      <title>הרב יחיאל יעיש | חובת האדם בעולמו, מפגש שלישי · י״ז כסלו תשפ״ו (חלק 2)</title>
+      <description><![CDATA[<p>חובת האדם בעולמו, מפגש שלישי<br>מעביר: הרב יחיאל יעיש<br>סדרה: חובת האדם בעולמו · מפגש 3<br>תאריך: י״ז כסלו תשפ״ו (07.12.2025)</p><p>#הרב_יחיאל_יעיש #חובת_האדם_בעולמו</p>]]></description>
+      <content:encoded><![CDATA[<p>חובת האדם בעולמו, מפגש שלישי<br>מעביר: הרב יחיאל יעיש<br>סדרה: חובת האדם בעולמו · מפגש 3<br>תאריך: י״ז כסלו תשפ״ו (07.12.2025)</p><p>#הרב_יחיאל_יעיש #חובת_האדם_בעולמו</p>]]></content:encoded>
+      <itunes:summary>חובת האדם בעולמו, מפגש שלישי
+מעביר: הרב יחיאל יעיש
+סדרה: חובת האדם בעולמו · מפגש 3
+תאריך: י״ז כסלו תשפ״ו (07.12.2025)
+
+#הרב_יחיאל_יעיש #חובת_האדם_בעולמו</itunes:summary>
+      <itunes:author>הרב יחיאל יעיש</itunes:author>
+      <itunes:keywords>הרב יחיאל יעיש,חובת האדם בעולמו</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2025/1WCqcwvL9XW1-hDnz2oITLfSNP9o6Bvid.mp3" length="23037541" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-ab46d9c4-e4f2-4c37-aa8b-71b78178fe38</guid>
+      <pubDate>Sun, 07 Dec 2025 20:00:00 +0200</pubDate>
+      <itunes:duration>2879</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:person role="host">הרב יחיאל יעיש</podcast:person>
+    </item>
+    <item>
+      <title>הרב יחיאל יעיש | חובת האדם בעולמו, מפגש שלישי · י״ז כסלו תשפ״ו (חלק 1)</title>
       <description><![CDATA[<p>חובת האדם בעולמו, מפגש שלישי<br>מעביר: הרב יחיאל יעיש<br>סדרה: חובת האדם בעולמו · מפגש 3<br>תאריך: י״ז כסלו תשפ״ו (07.12.2025)</p><p>#הרב_יחיאל_יעיש #חובת_האדם_בעולמו</p>]]></description>
       <content:encoded><![CDATA[<p>חובת האדם בעולמו, מפגש שלישי<br>מעביר: הרב יחיאל יעיש<br>סדרה: חובת האדם בעולמו · מפגש 3<br>תאריך: י״ז כסלו תשפ״ו (07.12.2025)</p><p>#הרב_יחיאל_יעיש #חובת_האדם_בעולמו</p>]]></content:encoded>
       <itunes:summary>חובת האדם בעולמו, מפגש שלישי
@@ -2372,26 +2436,6 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <podcast:person role="host">הרב יוסף צבי רימון</podcast:person>
-    </item>
-    <item>
-      <title>הרב יחיאל יעיש | חובת האדם בעולמו, מפגש שני</title>
-      <description><![CDATA[<p>חובת האדם בעולמו, מפגש שני<br>מעביר: הרב יחיאל יעיש<br>סדרה: חובת האדם בעולמו · מפגש 2<br>תאריך: י׳ כסלו תשפ״ו (30.11.2025)</p><p>#הרב_יחיאל_יעיש #חובת_האדם_בעולמו</p>]]></description>
-      <content:encoded><![CDATA[<p>חובת האדם בעולמו, מפגש שני<br>מעביר: הרב יחיאל יעיש<br>סדרה: חובת האדם בעולמו · מפגש 2<br>תאריך: י׳ כסלו תשפ״ו (30.11.2025)</p><p>#הרב_יחיאל_יעיש #חובת_האדם_בעולמו</p>]]></content:encoded>
-      <itunes:summary>חובת האדם בעולמו, מפגש שני
-מעביר: הרב יחיאל יעיש
-סדרה: חובת האדם בעולמו · מפגש 2
-תאריך: י׳ כסלו תשפ״ו (30.11.2025)
-
-#הרב_יחיאל_יעיש #חובת_האדם_בעולמו</itunes:summary>
-      <itunes:author>הרב יחיאל יעיש</itunes:author>
-      <itunes:keywords>הרב יחיאל יעיש,חובת האדם בעולמו</itunes:keywords>
-      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2025/1WCqcwvL9XW1-hDnz2oITLfSNP9o6Bvid.mp3" length="23037541" type="audio/mpeg"/>
-      <guid isPermaLink="false">mirpeset-rec-ab46d9c4-e4f2-4c37-aa8b-71b78178fe38</guid>
-      <pubDate>Sun, 30 Nov 2025 20:00:00 +0200</pubDate>
-      <itunes:duration>2879</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-      <podcast:person role="host">הרב יחיאל יעיש</podcast:person>
     </item>
     <item>
       <title>הרב יוני מילוא | סוד עוצמתה של האחווה</title>
@@ -2675,6 +2719,49 @@
       <podcast:person role="host">הרב יואב אוריאל</podcast:person>
     </item>
     <item>
+      <title>הרב יוני מילוא | תיבת פנדורה ותיקון העולם · כ״ד תשרי תשפ״ו (חלק 3)</title>
+      <description><![CDATA[<p>תיבת פנדורה ותיקון העולם<br>מעביר: הרב יוני מילוא<br>מסגרת: כולל ליל שישי<br>מועד: הושענא רבה<br>תאריך: כ״ד תשרי תשפ״ו (16.10.2025)<br>מקום: המרפסת</p><p>#הרב_יוני_מילוא #הושענא_רבה #כולל_ליל_שישי</p>]]></description>
+      <content:encoded><![CDATA[<p>תיבת פנדורה ותיקון העולם<br>מעביר: הרב יוני מילוא<br>מסגרת: כולל ליל שישי<br>מועד: הושענא רבה<br>תאריך: כ״ד תשרי תשפ״ו (16.10.2025)<br>מקום: המרפסת</p><p>#הרב_יוני_מילוא #הושענא_רבה #כולל_ליל_שישי</p>]]></content:encoded>
+      <itunes:summary>תיבת פנדורה ותיקון העולם
+מעביר: הרב יוני מילוא
+מסגרת: כולל ליל שישי
+מועד: הושענא רבה
+תאריך: כ״ד תשרי תשפ״ו (16.10.2025)
+מקום: המרפסת
+
+#הרב_יוני_מילוא #הושענא_רבה #כולל_ליל_שישי</itunes:summary>
+      <itunes:author>הרב יוני מילוא</itunes:author>
+      <itunes:keywords>הרב יוני מילוא,הושענא רבה,כולל ליל שישי</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2025/1o9sNkfvEoQq-QWbaERRDq_SRonI5tAfO.mp3" length="32885254" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-814a1db5-cc40-434f-a359-8c387b8a9cf0</guid>
+      <pubDate>Thu, 16 Oct 2025 20:00:00 +0300</pubDate>
+      <itunes:duration>4110</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:person role="host">הרב יוני מילוא</podcast:person>
+    </item>
+    <item>
+      <title>הרב יואב אוריאל | הושענא רבה</title>
+      <description><![CDATA[<p>הושענא רבה<br>מעביר: הרב יואב אוריאל<br>מסגרת: כולל ליל שישי<br>מועד: הושענא רבה<br>תאריך: כ״ד תשרי תשפ״ו (16.10.2025)</p><p>#הרב_יואב_אוריאל #הושענא_רבה #כולל_ליל_שישי</p>]]></description>
+      <content:encoded><![CDATA[<p>הושענא רבה<br>מעביר: הרב יואב אוריאל<br>מסגרת: כולל ליל שישי<br>מועד: הושענא רבה<br>תאריך: כ״ד תשרי תשפ״ו (16.10.2025)</p><p>#הרב_יואב_אוריאל #הושענא_רבה #כולל_ליל_שישי</p>]]></content:encoded>
+      <itunes:summary>הושענא רבה
+מעביר: הרב יואב אוריאל
+מסגרת: כולל ליל שישי
+מועד: הושענא רבה
+תאריך: כ״ד תשרי תשפ״ו (16.10.2025)
+
+#הרב_יואב_אוריאל #הושענא_רבה #כולל_ליל_שישי</itunes:summary>
+      <itunes:author>הרב יואב אוריאל</itunes:author>
+      <itunes:keywords>הרב יואב אוריאל,הושענא רבה,כולל ליל שישי</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2025/1sfCy7qSvh77j17odSdbhyxZBkp3dxU7V.mp3" length="25427821" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-5d7c9fe8-6d88-40a6-bf10-c8b2b20d331d</guid>
+      <pubDate>Thu, 16 Oct 2025 20:00:00 +0300</pubDate>
+      <itunes:duration>3178</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:person role="host">הרב יואב אוריאל</podcast:person>
+    </item>
+    <item>
       <title>הרב יוני מילוא | תיבת פנדורה ותיקון העולם · כ״ד תשרי תשפ״ו (חלק 2)</title>
       <description><![CDATA[<p>תיבת פנדורה ותיקון העולם<br>מעביר: הרב יוני מילוא<br>מסגרת: כולל ליל שישי<br>תאריך: כ״ד תשרי תשפ״ו (16.10.2025)<br>מקום: המרפסת</p><p>#הרב_יוני_מילוא #כולל_ליל_שישי</p>]]></description>
       <content:encoded><![CDATA[<p>תיבת פנדורה ותיקון העולם<br>מעביר: הרב יוני מילוא<br>מסגרת: כולל ליל שישי<br>תאריך: כ״ד תשרי תשפ״ו (16.10.2025)<br>מקום: המרפסת</p><p>#הרב_יוני_מילוא #כולל_ליל_שישי</p>]]></content:encoded>
@@ -2757,26 +2844,6 @@
       <podcast:person role="host">הרב שי דדוש</podcast:person>
     </item>
     <item>
-      <title>הרב ברוך הרניק | חג סוכות</title>
-      <description><![CDATA[<p>חג סוכות<br>מעביר: הרב ברוך הרניק<br>מועד: סוכות<br>תאריך: כ״ב תשרי תשפ״ו (14.10.2025)</p><p>#הרב_ברוך_הרניק #סוכות</p>]]></description>
-      <content:encoded><![CDATA[<p>חג סוכות<br>מעביר: הרב ברוך הרניק<br>מועד: סוכות<br>תאריך: כ״ב תשרי תשפ״ו (14.10.2025)</p><p>#הרב_ברוך_הרניק #סוכות</p>]]></content:encoded>
-      <itunes:summary>חג סוכות
-מעביר: הרב ברוך הרניק
-מועד: סוכות
-תאריך: כ״ב תשרי תשפ״ו (14.10.2025)
-
-#הרב_ברוך_הרניק #סוכות</itunes:summary>
-      <itunes:author>הרב ברוך הרניק</itunes:author>
-      <itunes:keywords>הרב ברוך הרניק,סוכות</itunes:keywords>
-      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2025/1AwlzU2ptR30ibCId4JEgAnTnZB9lPWb9.mp3" length="25346520" type="audio/mpeg"/>
-      <guid isPermaLink="false">mirpeset-rec-5316fe67-b9f6-4974-bd84-2e6c76826c41</guid>
-      <pubDate>Tue, 14 Oct 2025 20:00:00 +0300</pubDate>
-      <itunes:duration>3168</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-      <podcast:person role="host">הרב ברוך הרניק</podcast:person>
-    </item>
-    <item>
       <title>הרב שמעון טייכנר | הארת חג סוכות</title>
       <description><![CDATA[<p>הארת חג סוכות<br>מעביר: הרב שמעון טייכנר<br>מועד: סוכות<br>תאריך: כ״ב תשרי תשפ״ו (14.10.2025)</p><p>#הרב_שמעון_טייכנר #סוכות</p>]]></description>
       <content:encoded><![CDATA[<p>הארת חג סוכות<br>מעביר: הרב שמעון טייכנר<br>מועד: סוכות<br>תאריך: כ״ב תשרי תשפ״ו (14.10.2025)</p><p>#הרב_שמעון_טייכנר #סוכות</p>]]></content:encoded>
@@ -2815,46 +2882,6 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <podcast:person role="host">הרב יהונתן גיאת</podcast:person>
-    </item>
-    <item>
-      <title>הרב יוני מילוא | הושענא רבה</title>
-      <description><![CDATA[<p>הושענא רבה<br>מעביר: הרב יוני מילוא<br>מועד: הושענא רבה<br>תאריך: כ׳ תשרי תשפ״ו (12.10.2025)</p><p>#הרב_יוני_מילוא #הושענא_רבה</p>]]></description>
-      <content:encoded><![CDATA[<p>הושענא רבה<br>מעביר: הרב יוני מילוא<br>מועד: הושענא רבה<br>תאריך: כ׳ תשרי תשפ״ו (12.10.2025)</p><p>#הרב_יוני_מילוא #הושענא_רבה</p>]]></content:encoded>
-      <itunes:summary>הושענא רבה
-מעביר: הרב יוני מילוא
-מועד: הושענא רבה
-תאריך: כ׳ תשרי תשפ״ו (12.10.2025)
-
-#הרב_יוני_מילוא #הושענא_רבה</itunes:summary>
-      <itunes:author>הרב יוני מילוא</itunes:author>
-      <itunes:keywords>הרב יוני מילוא,הושענא רבה</itunes:keywords>
-      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2025/1o9sNkfvEoQq-QWbaERRDq_SRonI5tAfO.mp3" length="32885254" type="audio/mpeg"/>
-      <guid isPermaLink="false">mirpeset-rec-814a1db5-cc40-434f-a359-8c387b8a9cf0</guid>
-      <pubDate>Sun, 12 Oct 2025 20:00:00 +0300</pubDate>
-      <itunes:duration>4110</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-      <podcast:person role="host">הרב יוני מילוא</podcast:person>
-    </item>
-    <item>
-      <title>הרב יואב אוריאל | הושענא רבה</title>
-      <description><![CDATA[<p>הושענא רבה<br>מעביר: הרב יואב אוריאל<br>מועד: הושענא רבה<br>תאריך: כ׳ תשרי תשפ״ו (12.10.2025)</p><p>#הרב_יואב_אוריאל #הושענא_רבה</p>]]></description>
-      <content:encoded><![CDATA[<p>הושענא רבה<br>מעביר: הרב יואב אוריאל<br>מועד: הושענא רבה<br>תאריך: כ׳ תשרי תשפ״ו (12.10.2025)</p><p>#הרב_יואב_אוריאל #הושענא_רבה</p>]]></content:encoded>
-      <itunes:summary>הושענא רבה
-מעביר: הרב יואב אוריאל
-מועד: הושענא רבה
-תאריך: כ׳ תשרי תשפ״ו (12.10.2025)
-
-#הרב_יואב_אוריאל #הושענא_רבה</itunes:summary>
-      <itunes:author>הרב יואב אוריאל</itunes:author>
-      <itunes:keywords>הרב יואב אוריאל,הושענא רבה</itunes:keywords>
-      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2025/1sfCy7qSvh77j17odSdbhyxZBkp3dxU7V.mp3" length="25427821" type="audio/mpeg"/>
-      <guid isPermaLink="false">mirpeset-rec-5d7c9fe8-6d88-40a6-bf10-c8b2b20d331d</guid>
-      <pubDate>Sun, 12 Oct 2025 20:00:00 +0300</pubDate>
-      <itunes:duration>3178</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-      <podcast:person role="host">הרב יואב אוריאל</podcast:person>
     </item>
     <item>
       <title>הרב לביא אנגלמן | הושענא רבה</title>
@@ -2897,24 +2924,26 @@
       <podcast:person role="host">הרב שי סבג</podcast:person>
     </item>
     <item>
-      <title>הרב ערן טמיר | הכנה ליום הכיפורים</title>
-      <description><![CDATA[<p>הכנה ליום הכיפורים<br>מעביר: הרב ערן טמיר<br>מועד: יום הכיפורים<br>תאריך: ז׳ תשרי תשפ״ו (29.09.2025)</p><p>#הרב_ערן_טמיר #יום_הכיפורים</p>]]></description>
-      <content:encoded><![CDATA[<p>הכנה ליום הכיפורים<br>מעביר: הרב ערן טמיר<br>מועד: יום הכיפורים<br>תאריך: ז׳ תשרי תשפ״ו (29.09.2025)</p><p>#הרב_ערן_טמיר #יום_הכיפורים</p>]]></content:encoded>
-      <itunes:summary>הכנה ליום הכיפורים
-מעביר: הרב ערן טמיר
-מועד: יום הכיפורים
-תאריך: ז׳ תשרי תשפ״ו (29.09.2025)
+      <title>הרב ברוך הרניק | סוכות</title>
+      <description><![CDATA[<p>סוכות<br>מעביר: הרב ברוך הרניק<br>מסגרת: כולל ליל שישי<br>מועד: סוכות<br>תאריך: י״ז תשרי תשפ״ו (09.10.2025)<br>מקום: המרפסת</p><p>#הרב_ברוך_הרניק #סוכות #כולל_ליל_שישי</p>]]></description>
+      <content:encoded><![CDATA[<p>סוכות<br>מעביר: הרב ברוך הרניק<br>מסגרת: כולל ליל שישי<br>מועד: סוכות<br>תאריך: י״ז תשרי תשפ״ו (09.10.2025)<br>מקום: המרפסת</p><p>#הרב_ברוך_הרניק #סוכות #כולל_ליל_שישי</p>]]></content:encoded>
+      <itunes:summary>סוכות
+מעביר: הרב ברוך הרניק
+מסגרת: כולל ליל שישי
+מועד: סוכות
+תאריך: י״ז תשרי תשפ״ו (09.10.2025)
+מקום: המרפסת
 
-#הרב_ערן_טמיר #יום_הכיפורים</itunes:summary>
-      <itunes:author>הרב ערן טמיר</itunes:author>
-      <itunes:keywords>הרב ערן טמיר,יום הכיפורים</itunes:keywords>
-      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2025/1PvM1kIORO7pIIdHfXjj1IvYwEq8hCW7a.mp3" length="27455972" type="audio/mpeg"/>
-      <guid isPermaLink="false">mirpeset-rec-860341be-a5ae-4af9-b7eb-263f71eeb82f</guid>
-      <pubDate>Mon, 29 Sep 2025 20:00:00 +0300</pubDate>
-      <itunes:duration>3431</itunes:duration>
+#הרב_ברוך_הרניק #סוכות #כולל_ליל_שישי</itunes:summary>
+      <itunes:author>הרב ברוך הרניק</itunes:author>
+      <itunes:keywords>הרב ברוך הרניק,סוכות,כולל ליל שישי</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2025/1AwlzU2ptR30ibCId4JEgAnTnZB9lPWb9.mp3" length="25346520" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-5316fe67-b9f6-4974-bd84-2e6c76826c41</guid>
+      <pubDate>Thu, 09 Oct 2025 20:00:00 +0300</pubDate>
+      <itunes:duration>3168</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
-      <podcast:person role="host">הרב ערן טמיר</podcast:person>
+      <podcast:person role="host">הרב ברוך הרניק</podcast:person>
     </item>
     <item>
       <title>הרב חגי לונדין | הכנה ליום הכיפורים</title>
@@ -2955,6 +2984,26 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <podcast:person role="host">הרב ברוך רוזנבלום</podcast:person>
+    </item>
+    <item>
+      <title>הרב ערן טמיר | עבודת ה' בעשרת ימי תשובה</title>
+      <description><![CDATA[<p>עבודת ה&#x27; בעשרת ימי תשובה<br>מעביר: הרב ערן טמיר<br>מועד: יום הכיפורים<br>תאריך: ו׳ תשרי תשפ״ו (28.09.2025)</p><p>#הרב_ערן_טמיר #יום_הכיפורים</p>]]></description>
+      <content:encoded><![CDATA[<p>עבודת ה&#x27; בעשרת ימי תשובה<br>מעביר: הרב ערן טמיר<br>מועד: יום הכיפורים<br>תאריך: ו׳ תשרי תשפ״ו (28.09.2025)</p><p>#הרב_ערן_טמיר #יום_הכיפורים</p>]]></content:encoded>
+      <itunes:summary>עבודת ה' בעשרת ימי תשובה
+מעביר: הרב ערן טמיר
+מועד: יום הכיפורים
+תאריך: ו׳ תשרי תשפ״ו (28.09.2025)
+
+#הרב_ערן_טמיר #יום_הכיפורים</itunes:summary>
+      <itunes:author>הרב ערן טמיר</itunes:author>
+      <itunes:keywords>הרב ערן טמיר,יום הכיפורים</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2025/1PvM1kIORO7pIIdHfXjj1IvYwEq8hCW7a.mp3" length="27455972" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-860341be-a5ae-4af9-b7eb-263f71eeb82f</guid>
+      <pubDate>Sun, 28 Sep 2025 20:00:00 +0300</pubDate>
+      <itunes:duration>3431</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:person role="host">הרב ערן טמיר</podcast:person>
     </item>
     <item>
       <title>הרב ניסים דעי | הכנה לראש השנה</title>
