@@ -25,7 +25,46 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>no</podcast:locked>
-    <lastBuildDate>Sun, 20 Dec 2026 11:27:38 +0200</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:23:29 +0200</lastBuildDate>
+    <item>
+      <title>הרב לביא אנגלמן | לכל איש יש שם. פרשת שמות</title>
+      <description><![CDATA[<p>לכל איש יש שם. פרשת שמות<br>מעביר: הרב לביא אנגלמן<br>תאריך: י״ד טבת תשפ״ז (24.12.2026)</p><p>#הרב_לביא_אנגלמן</p>]]></description>
+      <content:encoded><![CDATA[<p>לכל איש יש שם. פרשת שמות<br>מעביר: הרב לביא אנגלמן<br>תאריך: י״ד טבת תשפ״ז (24.12.2026)</p><p>#הרב_לביא_אנגלמן</p>]]></content:encoded>
+      <itunes:summary>לכל איש יש שם. פרשת שמות
+מעביר: הרב לביא אנגלמן
+תאריך: י״ד טבת תשפ״ז (24.12.2026)
+
+#הרב_לביא_אנגלמן</itunes:summary>
+      <itunes:author>הרב לביא אנגלמן</itunes:author>
+      <itunes:keywords>הרב לביא אנגלמן</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/1tfHzOexbvXxU7WXeIouzqYRXslfCgfum.mp3" length="21166529" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-ed2fac9a-3691-4b10-b75b-e32a5b3b053a</guid>
+      <pubDate>Thu, 24 Dec 2026 20:00:00 +0200</pubDate>
+      <itunes:duration>2645</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:person role="host">הרב לביא אנגלמן</podcast:person>
+    </item>
+    <item>
+      <title>הרב אהוד אחיטוב | הרבנים לבית משפחת הדאיה – תולדות הצדיקים לבית משפחת הדאיה</title>
+      <description><![CDATA[<p>הרבנים לבית משפחת הדאיה – תולדות הצדיקים לבית משפחת הדאיה<br>מעביר: הרב אהוד אחיטוב<br>סדרה: הרבנים לבית משפחת הדאיה<br>תאריך: י׳ טבת תשפ״ז (20.12.2026)</p><p>#הרב_אהוד_אחיטוב #הרבנים_לבית_משפחת_הדאיה</p>]]></description>
+      <content:encoded><![CDATA[<p>הרבנים לבית משפחת הדאיה – תולדות הצדיקים לבית משפחת הדאיה<br>מעביר: הרב אהוד אחיטוב<br>סדרה: הרבנים לבית משפחת הדאיה<br>תאריך: י׳ טבת תשפ״ז (20.12.2026)</p><p>#הרב_אהוד_אחיטוב #הרבנים_לבית_משפחת_הדאיה</p>]]></content:encoded>
+      <itunes:summary>הרבנים לבית משפחת הדאיה – תולדות הצדיקים לבית משפחת הדאיה
+מעביר: הרב אהוד אחיטוב
+סדרה: הרבנים לבית משפחת הדאיה
+תאריך: י׳ טבת תשפ״ז (20.12.2026)
+
+#הרב_אהוד_אחיטוב #הרבנים_לבית_משפחת_הדאיה</itunes:summary>
+      <itunes:author>הרב אהוד אחיטוב</itunes:author>
+      <itunes:keywords>הרב אהוד אחיטוב,הרבנים לבית משפחת הדאיה</itunes:keywords>
+      <enclosure url="https://github.com/elikbelik100/mirpeset-podcast/releases/download/audio-2026/1tGSmr-Tlj9hwEOrwD1U5t_Unp1_KXPn7.mp3" length="26961569" type="audio/mpeg"/>
+      <guid isPermaLink="false">mirpeset-rec-8e68276b-94da-4341-ab4c-6e596a5aa740</guid>
+      <pubDate>Sun, 20 Dec 2026 20:00:00 +0200</pubDate>
+      <itunes:duration>3370</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:person role="host">הרב אהוד אחיטוב</podcast:person>
+    </item>
     <item>
       <title>רבני המרפסת | יום הקדיש הכללי</title>
       <description><![CDATA[<p>יום הקדיש הכללי<br>מעביר: רבני המרפסת<br>תאריך: ז׳ טבת תשפ״ז (17.12.2026)</p><p>#רבני_המרפסת</p>]]></description>

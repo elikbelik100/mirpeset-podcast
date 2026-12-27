@@ -1,9 +1,9 @@
 # דוח תיוג – המרפסת פודקאסט
 
-עודכן: 20.12.2026 11:27
+עודכן: 27.12.2026 12:23
 
-- פרקים בפיד: **152**
-- הקלטות שזוהו: 163
+- פרקים בפיד: **154**
+- הקלטות שזוהו: 165
 - ממתינות לעיבוד: 11
 - נכשלו: 11
 
@@ -36,17 +36,17 @@
 
 פתחו כל קישור ← שיתוף ← "כל מי שיש לו את הקישור" (צופה). הבוט ינסה שוב בריצה הבאה.
 
-- הרב שניאור אשכנזי | כולל ליל שישי – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 11) – https://drive.google.com/file/d/14Mf0_ibRz9IzHkQQ3AcWj-t_JxTW891Z/view
-- הרב יואב אוריאל | סודו של חנוכה – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 11) – https://drive.google.com/file/d/1kMI-8BAUqenRV2lUSab-DYqlFpo2Y2x-/view
-- הרב מרדכי מאיר | ד' חול המועד – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 11) – https://drive.google.com/file/d/1TVw4uBkMmATPLFYFeHdqhovKG13bPZfv/view
-- הרב אלי פיינסילבר | שמונה קבצים – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 11) – https://drive.google.com/file/d/19QlTe2sUm9J07rXQPTVrh8y9XkglNHjy/view
-- הרב יוני מילוא | צום ט' באב – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 11) – https://drive.google.com/file/d/1G9S9BMgcusyMFtV89W2txuVji6H6l6Vt/view
-- הרב טל מרום | תשעה באב – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 11) – https://drive.google.com/file/d/1gxZiESPvdaYaqRfkPmwTLql8EIJxsqHJ/view
-- הרב ברוך רוזנבלום | לקראת תשעה באב – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 11) – https://drive.google.com/file/d/1uVceMBnQY8I7gkUfIGJ4Z-PgBzS9YG20/view
-- הרב ליאון שילאן | כולל ליל שישי – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 11) – https://drive.google.com/file/d/1pnLQR8Cuk6jjhDpH492Gv-GHJGSXF01T/view
-- הרב ערן דאום | לקראת עשרה בטבת – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 11) – https://drive.google.com/file/d/1Bxq6XH9h0b5L9T0I-UfwI--mU8B2gMCA/view
-- הרב ערן טמיר | משנכנס אדר מרבין בשמחה – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 11) – https://drive.google.com/file/d/1391hzbpePqh44RFSEME4s8oueakDxT_2/view
-- הרב ערן טמיר | לקראת תשעה באב – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 11) – https://drive.google.com/file/d/10Zb2BM0G62Rd8xgwI_JVZ-7QlzbB9h7u/view
+- הרב שניאור אשכנזי | כולל ליל שישי – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 12) – https://drive.google.com/file/d/14Mf0_ibRz9IzHkQQ3AcWj-t_JxTW891Z/view
+- הרב יואב אוריאל | סודו של חנוכה – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 12) – https://drive.google.com/file/d/1kMI-8BAUqenRV2lUSab-DYqlFpo2Y2x-/view
+- הרב מרדכי מאיר | ד' חול המועד – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 12) – https://drive.google.com/file/d/1TVw4uBkMmATPLFYFeHdqhovKG13bPZfv/view
+- הרב אלי פיינסילבר | שמונה קבצים – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 12) – https://drive.google.com/file/d/19QlTe2sUm9J07rXQPTVrh8y9XkglNHjy/view
+- הרב יוני מילוא | צום ט' באב – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 12) – https://drive.google.com/file/d/1G9S9BMgcusyMFtV89W2txuVji6H6l6Vt/view
+- הרב טל מרום | תשעה באב – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 12) – https://drive.google.com/file/d/1gxZiESPvdaYaqRfkPmwTLql8EIJxsqHJ/view
+- הרב ברוך רוזנבלום | לקראת תשעה באב – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 12) – https://drive.google.com/file/d/1uVceMBnQY8I7gkUfIGJ4Z-PgBzS9YG20/view
+- הרב ליאון שילאן | כולל ליל שישי – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 12) – https://drive.google.com/file/d/1pnLQR8Cuk6jjhDpH492Gv-GHJGSXF01T/view
+- הרב ערן דאום | לקראת עשרה בטבת – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 12) – https://drive.google.com/file/d/1Bxq6XH9h0b5L9T0I-UfwI--mU8B2gMCA/view
+- הרב ערן טמיר | משנכנס אדר מרבין בשמחה – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 12) – https://drive.google.com/file/d/1391hzbpePqh44RFSEME4s8oueakDxT_2/view
+- הרב ערן טמיר | לקראת תשעה באב – הקובץ לא משותף לכל מי שיש לו את הקישור (ניסיונות: 12) – https://drive.google.com/file/d/10Zb2BM0G62Rd8xgwI_JVZ-7QlzbB9h7u/view
 
 ## דולגו (1)
 
@@ -56,6 +56,8 @@
 
 | תאריך | כותרת | מועד | סדרה / מסגרת |
 |---|---|---|---|
+| 24.12.2026 | הרב לביא אנגלמן \| לכל איש יש שם. פרשת שמות |  |  |
+| 20.12.2026 | הרב אהוד אחיטוב \| הרבנים לבית משפחת הדאיה – תולדות הצדיקים לבית משפחת הדאיה |  | הרבנים לבית משפחת הדאיה |
 | 17.12.2026 | רבני המרפסת \| יום הקדיש הכללי |  |  |
 | 16.12.2026 | הרב חגי לונדין \| פרשת ויגש |  |  |
 | 22.11.2026 | הרב רועי אהרוני \| ותצא דינה |  |  |
